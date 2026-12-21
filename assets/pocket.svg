@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="423" viewBox="0 0 620 423" role="img" aria-labelledby="title desc">
+  <title id="title">Hansraj’s developer terminal and highlights</title>
+  <desc id="desc">Full-stack developer, founder and designer. Twelve wins in forty hackathons. AceZen works across twelve countries and four continents. My bots reached Discord communities with a million members. I helped raise one lakh rupees for cancer care.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="0.25">
+      <stop stop-color="#0c142b"/><stop offset="0.58" stop-color="#111932"/><stop offset="1" stop-color="#29204d"/>
+    </linearGradient>
+    <clipPath id="edge"><rect x="1" y="1" width="618" height="421" rx="17"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 25px; fill: #f9f1dc }
+    .cmd { fill: #8de9cb; font-weight: 700 }
+    .prompt { fill: #ff946c; font-weight: 700 }
+    .reply { fill: #ebecff }
+    .head { fill: #c8cff1; font-size: 20px; font-weight: 600 }
+    .link { fill: #ffd28a; font-size: 18px; letter-spacing: 1px; font-weight: 700 }
+    .big { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 27px; font-weight: 700; fill: #fff2cd }
+    .small { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 19px; fill: #c3cbe8 }
+    .closed {display:none}
+    .head {font-size:24px} .link {font-size:22px} .small {font-size:23px} .big {font-size:30px}
+  </style>
+  <g clip-path="url(#edge)">
+    <rect width="620" height="423" fill="url(#night)"/>
+    <rect width="620" height="55" fill="#212949"/>
+    <g transform="translate(28 27.5)">
+      <circle r="7" fill="#ff7d77"/><circle cx="24" r="7" fill="#ffd17a"/><circle cx="48" r="7" fill="#78e1b4"/>
+    </g>
+    <text class="head" x="108" y="34.5">hansraj@coast</text>
+    <text class="link" text-anchor="end" x="562" y="34.5">OPEN TERMINAL</text>
+    <path transform="translate(573 19.5)" d="M0 16 15 1 M3 1h12v12" stroke="#ffd18d" stroke-width="3.5" fill="none"/>
+    <g>
+      <text x="24" y="99" style="font-size:28px"><tspan class="prompt">$ </tspan><tspan class="cmd">whoami</tspan></text>
+      <text x="24" y="143" class="reply" style="font-size:30px;font-weight:bold">Full-stack developer</text>
+      <text x="24" y="182" style="font-size:24px;fill:#aebdef">Founder + designer</text>
+    </g>
+    <g transform="translate(398 73) scale(3.85)">
+      <!-- A little terminal cat. All coordinates are on the same 54 by 34 pixel grid. -->
+      <g id="cat" shape-rendering="crispEdges">
+        <path fill="#252858" d="M1 30h50v2H1zM7 32h37v1H7z"/>
+        <g class="tail">
+          <path fill="#642f42" d="M39 21h4v-4h1v-2h2v-1h4v1h2v6h-2v-4h-3v5h-1v3h-3v2h-5z"/>
+          <path fill="#e7794d" d="M39 22h5v-5h2v5h-1v2h-2v1h-4zM46 15h4v1h1v3h-2v-2h-3z"/>
+          <path fill="#ffbd6b" d="M44 18h2v2h-2zM45 16h3v1h-3zM48 15h2v1h-2z"/>
+          <path fill="#fff0c1" d="M49 18h2v2h-2z"/>
+        </g>
+        <path fill="#bc5851" d="M26 14h11v2h2v2h2v4h1v5h-2v2H23z"/>
+        <path fill="#ff9d55" d="M26 15h10v2h2v2h2v4h1v4h-3v1H26z"/>
+        <path fill="#cc6344" d="M37 21h4v2h-4zM38 25h3v1h-3z"/>
+        <g class="ear">
+          <path fill="#ff9e55" d="M13 12V1h3v1h2v2h2v1h9V3h2V2h2V1h3v11z"/>
+          <path fill="#ffd382" d="M13 1h3v1h-2v7h-1zM34 1h2v1h-2zM29 5h2V3h2v2h-2v1h-2z"/>
+          <path fill="#c75850" d="M15 4h1v1h2v3h-3zM31 5h2V4h1v5h-3z"/>
+          <path fill="#ff96a1" d="M15 6h2v2h-2zM32 6h2v2h-2z"/>
+        </g>
+        <path fill="#f59a55" d="M14 8h4V6h2V5h9v1h2v2h4v2h2v8h-2v2h-3v2H17v-1h-3v-2h-2v-2h-1v-6h1V9h2z"/>
+        <path fill="#ffd17b" d="M12 11h2V9h3V8h2V7h2v-1h7V8h-6v1h-3v1h-2v1h-2v2h-3z"/>
+        <path fill="#be5948" d="M20 6h2v3h-2zM24 5h2v5h-2zM28 6h2v3h-2zM12 12h3v1h-3zM34 11h3v2h-3zM34 15h3v1h-3z"/>
+        <path fill="#fff0c1" d="M15 16h4v1h2v-2h7v1h3v1h3v2h-2v2h-3v3h-9v-3h-3v-2h-2z"/>
+        <g fill="#241c36" class="eyes">
+          <path d="M17 12h3v4h-3zM29 12h3v4h-3z"/>
+          <path fill="#fff9e8" d="M17 12h1v1h-1zM29 12h1v1h-1z"/>
+        </g>
+        <path class="closed" fill="#43233e" d="M17 15h3v1h-3zM29 15h3v1h-3z"/>
+        <path fill="#65304b" d="M23 15h3v1h-1v1h-1v-1h-1zM22 17h2v1h-2zM25 17h2v1h-2z"/>
+        <path fill="#ff7d77" d="M15 16h3v1h-3zM31 16h3v1h-3z"/>
+        <path fill="#ffedbc" d="M9 14h4v1H9zM10 17h4v1h-4zM36 14h4v1h-4zM35 17h4v1h-4z"/>
+        <path fill="#ffc071" d="M32 24h4v1h2v3h-8v-3h2z"/>
+        <path fill="#ffebba" d="M31 26h4v2h-5v-1h1z"/>
+        <!-- A laptop with a tiny prompt. -->
+        <path fill="#0c112c" d="M5 17h23v3h1v4h1v4h7v3H7v-4H6v-4H5z"/>
+        <path fill="#8999ed" d="M6 18h21v3h1v4h1v3H8v-4H7v-4H6z"/>
+        <path fill="#485692" d="M7 19h19v3h1v4h1v2H9v-4H8v-3H7z"/>
+        <path fill="#b5d8ff" d="M8 28h28v1H8z"/>
+        <path fill="#6179bc" d="M9 29h26v1H9z"/>
+        <path fill="#9df1ce" d="M14 21h2v1h1v1h1v1h-1v1h-1v1h-2v-1h1v-1h1v-1h-1v-1h-1zM18 25h4v1h-4z"/>
+        <g class="star" fill="#ffcf83">
+          <path d="M5 5h1v2h2v1H6v2H5V8H3V7h2zM43 2h1v2h2v1h-2v2h-1V5h-2V4h2zM49 9h1v1h-1zM1 13h1v1H1z"/>
+        </g>
+      </g>
+    </g>
+    <rect y="218" width="620" height="205" fill="#182344"/>
+    <path d="M0 218h620M310 230v76m0 26v76M16 320h588" fill="none" stroke="#354061" stroke-width="2"/>
+    <g transform="translate(22 243)">
+      <g transform="scale(3.1)" shape-rendering="crispEdges"><g fill="#ffbd54"><path d="M3 1h10v1h3v5h-2v2h-3v1H9v3h3v2H4v-2h3v-3H5V9H2V7H0V2h3z"/>
+  <path fill="#171b3c" d="M1 3h2v3h1v2H3V6H1zM13 3h2v3h-2v2h-1V6h1z"/>
+  <path fill="#fff2b1" d="M3 1h10v1H3zM4 3h1v4H4zM5 13h6v1H5z"/>
+  <path fill="#f17a43" d="M11 3h1v4h-1v1h-1v1H8V8h2V7h1zM4 14h8v1H4z"/>
+  <path fill="#fffae9" d="M7 3h2v1h1v1H9v2H7V5H6V4h1z"/></g></g>
+      <text x="68" y="19" class="big">12 wins</text>
+      <text x="68" y="49" class="small">40 hackathons</text>
+    </g>
+    <g transform="translate(332 243)">
+      <g transform="scale(3.1)" shape-rendering="crispEdges"><g fill="#5798ee"><path d="M5 1h6v1h2v1h1v2h1v6h-1v2h-1v1h-2v1H5v-1H3v-1H2v-2H1V5h1V3h1V2h2z"/>
+  <path fill="#324897" d="M14 6h1v5h-1v2h-1v1h-2v1H5v-1H3v-1h7v-1h2v-1h1V9h1z"/>
+  <path fill="#70e4af" d="M3 3h4v1h1v2H6v2H4V7H2V5h1zM6 8h3v1h1v2H8v2H6v-2H5V9h1zM10 3h3v2h1v3h-2V6H9V4h1zM11 9h2v2h-2z"/>
+  <path fill="#cef6eb" d="M5 1h5v1H5zM3 2h3v1H3zM2 4h1v2H2z"/></g></g>
+      <text x="68" y="19" class="big">12 countries</text>
+      <text x="68" y="49" class="small">4 continents</text>
+    </g>
+    <g transform="translate(22 345)">
+      <g transform="scale(3.1)" shape-rendering="crispEdges"><g><path fill="#ae9cff" d="M7 2h2v2h4v1h1v2h2v4h-2v2h-2v1H4v-1H2v-2H0V7h2V5h1V4h4z"/>
+  <path fill="#dcd7ff" d="M4 4h8v1H4zM2 6h1v5H2zM0 7h1v3H0zM4 12h5v1H4z"/>
+  <path fill="#6252af" d="M14 7h2v4h-2zM9 13h3v1H9z"/>
+  <path fill="#181d43" d="M4 6h8v1h1v4H3V7h1z"/>
+  <path fill="#87f0c5" d="M5 7h2v3H5zM9 7h2v3H9z"/>
+  <path fill="#ff8e7c" d="M7 1h2v2H7z"/></g></g>
+      <text x="68" y="19" class="big">1M+ people</text>
+      <text x="68" y="49" class="small">Discord reach</text>
+    </g>
+    <g transform="translate(332 345)">
+      <g transform="scale(3.1)" shape-rendering="crispEdges"><g><path fill="#f6566a" d="M2 2h4v1h1v1h2V3h1V2h4v1h1v1h1v4h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1H9v1H7v-1H6v-1H5v-1H4v-1H3v-1H2V9H1V8H0V4h1V3h1z"/>
+  <path fill="#ff9981" d="M2 2h4v1H3v1H2v3H0V4h1V3h1zM10 2h4v1h-4z"/>
+  <path fill="#be365e" d="M15 6h1v2h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1H9v1H7v-1H6v-1h3v-1h1v-1h1v-1h1V9h1V8h1V7h1z"/>
+  <path fill="#ffe2ba" d="M3 4h2v1H4v1H3z"/></g></g>
+      <text x="68" y="19" class="big">₹1 lakh</text>
+      <text x="68" y="49" class="small">for cancer care</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="618" height="421" rx="17" stroke="#364264" stroke-width="2" fill="none"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="336" viewBox="0 0 720 336" role="img" aria-labelledby="log-title">
+  <title id="log-title">Hansraj’s timeline. From a first Discord bot in 2017 to the Far Away Hackathon finals in 2026. Open the arcade.</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".25"><stop stop-color="#0b1428"/><stop offset="1" stop-color="#171d3b"/></linearGradient>
+    <linearGradient id="rail" x2="0" y2="1"><stop stop-color="#ff9976"/><stop offset=".5" stop-color="#cb98ff"/><stop offset="1" stop-color="#6edfc2"/></linearGradient>
+  </defs>
+  <style>
+    text {font: 24px Consolas, "Liberation Mono", monospace; fill:#eef1ff}
+    .prompt {fill:#ff9e76; font-weight:bold}
+    .command {fill:#92efcf; font-weight:bold}
+    .year {font-weight:bold}
+    @media (prefers-reduced-motion: no-preference){
+      .light {animation: rewind 7.2s steps(1) infinite}
+      .game {animation: bob 2s steps(1) infinite}
+    }
+    @keyframes rewind {
+      0% {transform:translateY(0)} 15% {transform:translateY(34px)}
+      30% {transform:translateY(68px)} 45% {transform:translateY(102px)}
+      60% {transform:translateY(136px)} 75% {transform:translateY(170px)}
+    }
+    @keyframes bob {0%,80% {transform:translateY(0)} 38% {transform:translateY(-4px)}}
+  </style>
+  <rect x="1" y="1" width="718" height="334" rx="17" fill="url(#night)" stroke="#3d4869" stroke-width="2"/>
+  <text x="25" y="41"><tspan class="prompt">$ </tspan><tspan class="command">./rewind --from 2017</tspan></text>
+  <path d="M34 75v170" fill="none" stroke="url(#rail)" stroke-width="4"/>
+  <g transform="translate(0 75)">
+    <circle cx="34" cy="0" r="7" fill="#ff9c76"/>
+    <text x="61" y="8"><tspan class="year" fill="#ff9c76">2017</tspan><tspan x="148">My first Node.js bot on Discord</tspan></text>
+  </g>
+  <g transform="translate(0 109)">
+    <circle cx="34" cy="0" r="7" fill="#ffb18a"/>
+    <text x="61" y="8"><tspan class="year" fill="#ffb18a">2020</tspan><tspan x="148">Esports design for 110K members</tspan></text>
+  </g>
+  <g transform="translate(0 143)">
+    <circle cx="34" cy="0" r="7" fill="#e4a5db"/>
+    <text x="61" y="8"><tspan class="year" fill="#e4a5db">2021</tspan><tspan x="148">Web3 campaigns reached 55K+</tspan></text>
+  </g>
+  <g transform="translate(0 177)">
+    <circle cx="34" cy="0" r="7" fill="#bcaff8"/>
+    <text x="61" y="8"><tspan class="year" fill="#bcaff8">2024</tspan><tspan x="148">RIT research and Internshala</tspan></text>
+  </g>
+  <g transform="translate(0 211)">
+    <circle cx="34" cy="0" r="7" fill="#9ec8ea"/>
+    <text x="61" y="8"><tspan class="year" fill="#9ec8ea">2025</tspan><tspan x="148">Smart India Hackathon finalist</tspan></text>
+  </g>
+  <g transform="translate(0 245)">
+    <circle cx="34" cy="0" r="7" fill="#85edd2"/>
+    <text x="61" y="8"><tspan class="year" fill="#85edd2">2026</tspan><tspan x="148">Bogieflow made the Far Away finals</tspan></text>
+  </g>
+  <circle class="light" cx="34" cy="75" r="12" fill="none" stroke="#fff1c4" stroke-width="2"/>
+  <g transform="translate(630 21) scale(4)" shape-rendering="crispEdges">
+    <g class="game">
+      <path fill="#ff916f" d="M2 0h1v1H2zM13 0h1v1h-1zM3 1h1v1H3zM12 1h1v1h-1zM4 2h8v1h2v1h1v2h1v3h-2V7h-1v2h-2V8H5v1H3V7H2v2H0V6h1V4h1V3h2zM3 9h2v1h2v1H4v-1H3zM11 9h2v1h-1v1H9v-1h2z"/>
+      <path fill="#ffd591" d="M4 2h8v1H4zM2 3h2v1H2zM12 3h2v1h-2z"/>
+      <path fill="#101933" d="M4 5h2v2H4zM10 5h2v2h-2z"/>
+    </g>
+  </g>
+  <path d="M21 275h678" stroke="#354364" stroke-width="2"/>
+  <text x="25" y="313"><tspan class="prompt">$ </tspan><tspan class="command">./snake --diet=commits</tspan></text>
+  <text x="666" y="312" text-anchor="end" style="font-size:21px;font-weight:bold;fill:#ffd384">PLAY</text>
+  <path d="M677 310l13-13m-11 0h11v11" stroke="#ffd384" stroke-width="3" fill="none"/>
+</svg>
