@@ -25,10 +25,11 @@ At eight, I built my first Discord bot with a friend. The bot had more permissio
 <details>
 <summary><code>~/wins</code> &nbsp; <strong>IRIS gold · HanoiForge global top 10 · Samsung Hackathon top 100</strong></summary>
 
-- **12 wins in 40 hackathons.** I also hosted my own.
+- **[12 wins in 40 hackathons](https://www.hansraj.site/#results).** I also hosted one.
 - **Global top 10** at HanoiForge in Vietnam and **top 100** at the Samsung Hackathon.
-- **Finalist** at Smart India Hackathon 2025, Far Away and CODEFUSION 2k26.
-- I won **IRIS gold**, received an **NCERT PRAYAS grant** and qualified for ISIR. I reached NCSC Nationals twice, plus RSBVP and NSSC Nationals.
+- **Finalist** at Smart India Hackathon 2025 and CODEFUSION 2k26. My railway track model, [Bogieflow](https://www.hansraj.site/#bogieflow), was a finalist at the international Far Away Hackathon.
+- I won **IRIS gold**, received an **NCERT PRAYAS grant** and qualified for ISIR.
+- I qualified for **RSBVP Nationals** at KV Cuttack. I also reached NSSC Nationals and made it to NCSC Nationals twice.
 - Also competed in vivo Ignite, the USAII Global AI Hackathon, Agentic Ethereum Nationals, TeenHacks LI and TECHJAM 2.0.
 
 </details>
@@ -36,7 +37,7 @@ At eight, I built my first Discord bot with a friend. The bot had more permissio
 <details>
 <summary><code>~/ventures</code> &nbsp; <strong>AceZen · Triple F · 1,500 signups for YC Singles</strong></summary>
 
-- I founded **[AceZen](https://www.acezen.in/)**, a B2B studio serving clients in **12 countries across 4 continents**.
+- I founded **[AceZen](https://www.acezen.in/)**, a B2B studio serving clients in **12 countries across 4 continents**. We reached **$2,500 in monthly recurring revenue**.
 - I co-founded **Triple F**, a founders’ house with a network spanning 100+ YC-selected projects.
 - **[YC Singles](https://www.hansraj.site/#yc-singles)** drew **1,500 waitlist signups** and **$500 in sponsored Claude credits**. It’s an independent project with no Y Combinator affiliation.
 - **[StillVoice](https://stillvoice.life/)** pairs your mood with a poem, painting or song. Its waitlist reached **1,000**.
@@ -69,13 +70,13 @@ At eight, I built my first Discord bot with a friend. The bot had more permissio
 <details>
 <summary><code>~/lab</code> &nbsp; <strong>Research, hardware, design and more apps</strong></summary>
 
-**Can a model predict reactions to a film it hasn’t seen?** I tested this with 30 viewers and eight films. [Read my preprint](https://github.com/Stormynubee/stillvoice-workspace/blob/v0.9.0/docs/research/cross-film-generalization/Tiwari_Cross_Film_Generalization.pdf) · [Results and DOI](https://github.com/Stormynubee/stillvoice-workspace/tree/history/docs/research/cross-film-generalization)
+**Can a model predict reactions to a film it hasn’t seen?** I tested this with 30 viewers and eight films. I published my independent preprint on physiological affect prediction on [Zenodo](https://zenodo.org/records/25134255). [Read the PDF](https://github.com/Stormynubee/stillvoice-workspace/blob/v0.9.0/docs/research/cross-film-generalization/Tiwari_Cross_Film_Generalization.pdf) · [Results and DOI](https://github.com/Stormynubee/stillvoice-workspace/tree/history/docs/research/cross-film-generalization)
 
 I also worked on research at RIT and published a paper on basalt in railway track beds.
 
 **Hardware** · I built a [gesture-to-speech glove and the UMANG desk assistant](https://www.hansraj.site/#hardware). My [StillVoice hardware notes](https://github.com/Stormynubee/stillvoice-workspace/tree/history/hardware) cover Bloom, the E.C.H.O. cooling prototype and a separate Vagus Nerve Stimulator research project.
 
-**The flower in the banner** comes from Bloom. Tap the hand rest to pause your work. The flower takes a minute to open. You can take as long as you want.
+**The flower in the banner** comes from [StillVoice Bloom](https://www.hansraj.site/#bloom). Tap the hand rest to pause your work. The flower takes a minute to open. You can take as long as you want.
 
 <img src="assets/bloom.svg" width="100%" alt="Bloom’s five LED patterns, from the resting dot through a sprout to a flower at 60 seconds.">
 
