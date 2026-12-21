@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="142" viewBox="0 0 620 142" role="img" aria-labelledby="title">
+  <title id="title">Press once to choose CMFWYG, then again to pick M and finish the word bloom.</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#0a1737"/><stop offset=".55" stop-color="#182655"/><stop offset="1" stop-color="#34214e"/>
+    </linearGradient>
+    <pattern id="points" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#abb8ff" opacity=".14"/></pattern>
+    <path id="next" d="M0 0h9v6h7v6h7v7h-7v6H9v6H0v-8h7v-5h6v-5H7V8H0z"/>
+  </defs>
+  <rect width="620" height="142" rx="14" fill="url(#sky)"/>
+  <rect width="620" height="142" rx="14" fill="url(#points)"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-weight="bold" text-anchor="middle">
+    <g fill="#d1d9ff" font-size="24" letter-spacing="2">
+      <text x="127" y="39">GROUP</text>
+      <text x="317" y="39">LETTER</text>
+      <text x="509" y="39">DRAFT</text>
+    </g>
+    <use href="#next" x="243" y="74" fill="#899bdb"/>
+    <use href="#next" x="376" y="74" fill="#899bdb"/>
+    <g fill="#ffd079" stroke="#fff1c6" stroke-width="3">
+      <rect x="26" y="55" width="200" height="68" rx="9"/>
+      <rect x="282" y="55" width="72" height="68" rx="9"/>
+    </g>
+    <g fill="#141f43" font-size="43">
+      <text x="127" y="103" letter-spacing="2">CMFWYG</text>
+      <text x="318" y="103">M</text>
+      <text x="493" y="103" fill="#fff1c6">bloo<tspan fill="#ffd079">m</tspan></text>
+    </g>
+  </g>
+  <g transform="translate(562 70) scale(5)">
+    <path fill="#ff7666" d="M3 0h2v1H3zM1 1h1v1H1zM3 1h2v1H3zM6 1h1v1H6zM0 2h1v1H0zM7 2h1v1H7zM1 3h1v1H1zM3 3h2v1H3zM6 3h1v1H6zM3 4h2v1H3z"/>
+    <path fill="#ffe581" d="M2 2h1v1H2zM5 2h1v1H5z"/>
+    <path fill="#8ee3a9" d="M1 5h2v1H1zM4 5h1v3H4zM6 5h1v1H6zM3 6h3v1H3z"/>
+  </g>
+</svg>

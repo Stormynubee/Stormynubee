@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168"
+     role="img" aria-labelledby="name explanation">
+  <title id="name">Typing the m in bloom with one switch</title>
+  <desc id="explanation">The first press selects the CMFWYG group. The second selects M. The last letter appears and the flower opens.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#0a1737"/><stop offset=".55" stop-color="#182655"/><stop offset="1" stop-color="#34214e"/>
+    </linearGradient>
+    <pattern id="points" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect x="9" y="9" width="2" height="2" fill="#abb8ff" opacity=".13"/>
+    </pattern>
+    <path id="arrow" d="M0 0h9v6h7v6h7v7h-7v6H9v6H0v-8h7v-5h6v-5H7V8H0z"/>
+    <path id="spark" d="M-2-9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+  </defs>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-weight: bold; text-anchor: middle }
+    .caption { font-size: 23px; letter-spacing: 3px; fill: #d1d9ff }
+    .type { font-size: 40px; fill: #fff1c6; letter-spacing: 3px }
+    .first, .second, .scanC, .waiting { opacity: 0 }
+    /* The base drawing is the completed word, including in reduced-motion mode. */
+    @media (prefers-reduced-motion: no-preference) {
+      .press, .first, .second, .third, .picked, .waiting, .scanC, .scanM, .finish, .flower, .glint {
+        animation: 7.6s steps(1,end) -4.9s infinite;
+      }
+      .press { animation-name: press }
+      .first { animation-name: first }
+      .second { animation-name: second }
+      .third { animation-name: third }
+      .picked { animation-name: picked }
+      .waiting { animation-name: waiting }
+      .scanC { animation-name: scanC }
+      .scanM { animation-name: scanM }
+      .finish { animation-name: finish }
+      .flower { animation-name: flower }
+      .glint { animation-name: glint }
+    }
+    @keyframes press {
+      0%, 31%, 58% { transform: translateY(0) }
+      26%, 53% { transform: translateY(10px) }
+    }
+    @keyframes first  { 0% { opacity: 1 } 10% { opacity: 0 } }
+    @keyframes second { 0%, 20% { opacity: 0 } 10% { opacity: 1 } }
+    @keyframes third  { 0% { opacity: 0 } 20% { opacity: 1 } }
+    @keyframes picked { 0% { opacity: 0 } 26% { opacity: 1 } }
+    @keyframes waiting { 0% { opacity: 1 } 26% { opacity: 0 } }
+    @keyframes scanC  { 0%, 43% { opacity: 0 } 32% { opacity: 1 } }
+    @keyframes scanM  { 0% { opacity: 0 } 43% { opacity: 1; fill: #a5eddb } 53% { opacity: 1; fill: #ffd079 } }
+    @keyframes finish { 0% { opacity: 0 } 53% { opacity: 1 } }
+    @keyframes flower { 0% { opacity: 0 } 57% { opacity: 1; transform: translateY(10px) } 61% { transform: translateY(0) } }
+    @keyframes glint  { 0%, 86% { opacity: 0 } 62%, 76% { opacity: 1 } 70% { opacity: .4 } }
+  </style>
+  <rect width="1000" height="168" rx="16" fill="url(#sky)"/>
+  <rect width="1000" height="168" rx="16" fill="url(#points)"/>
+
+  <!-- The same physical switch is pressed twice. -->
+  <g transform="translate(25 44)">
+    <path fill="#050e28" d="M0 27h10V17h80v10h10v41H89v10H11V68H0z"/>
+    <path fill="#53699a" d="M2 31h10v-8h76v8h10v28H88v9H12v-9H2z"/>
+    <path fill="#a0b1dc" d="M5 31h10v12H5zm80 0h10v12H85zM18 56h64v6H18z"/>
+    <path fill="#0d1539" d="M9 32h10V20h62v12h10v16H81v10H19V48H9z"/>
+    <g class="press">
+      <path fill="#942750" d="M15 11h70v28H75v8H25v-8H15z"/>
+      <path fill="#f25354" d="M15 7h70v22H75v8H25v-8H15z"/>
+      <path fill="#ff9767" d="M15 4h9v-9h52v9h9v13H75v8H25v-8H15z"/>
+      <path fill="#ffe3a2" d="M24 5h9v-5h29v6H35v6H24z"/>
+    </g>
+  </g>
+  <path d="M138 85h32" stroke="#96abec" stroke-dasharray="5 6" stroke-width="5"/>
+  <g class="caption">
+    <text x="284" y="45">GROUP</text>
+    <text x="561" y="45">LETTER</text>
+    <text x="831" y="45">DRAFT</text>
+  </g>
+  <g transform="translate(180 62)">
+    <rect width="208" height="72" y="5" rx="10" fill="#060f2c"/>
+    <rect width="208" height="72" rx="10" fill="#273969" stroke="#728dc4" stroke-width="3"/>
+    <rect class="picked" width="208" height="72" rx="10" fill="#ffd079" stroke="#ffefbc" stroke-width="3"/>
+    <g class="type">
+      <text class="first" x="105" y="49">ETAOIN</text>
+      <text class="second" x="105" y="49">SHRDLU</text>
+      <text class="third" x="105" y="49">CMFWYG</text>
+      <text class="picked" x="105" y="49" fill="#192043">CMFWYG</text>
+    </g>
+  </g>
+  <use href="#arrow" x="404" y="82" fill="#899bdb"/>
+  <g transform="translate(441 62)">
+    <rect width="240" height="72" y="5" rx="10" fill="#080f30"/>
+    <rect width="240" height="72" rx="10" fill="#121f46" stroke="#526999" stroke-width="3"/>
+    <path class="waiting" d="M15 38h20m18 0h20m18 0h20m18 0h20m18 0h20m18 0h20" stroke="#566b9e" stroke-width="5"/>
+    <g class="type picked">
+      <text x="26" y="49">C</text><text x="64" y="49">M</text>
+      <text x="102" y="49">F</text><text x="140" y="49">W</text>
+      <text x="178" y="49">Y</text><text x="216" y="49">G</text>
+      <g class="scanC">
+        <rect x="5" y="7" width="37" height="58" rx="6" fill="#a5eddb"/>
+        <text x="26" y="49" fill="#172143">C</text>
+      </g>
+      <g class="scanM" fill="#ffd079">
+        <rect x="44" y="7" width="37" height="58" rx="6"/>
+        <text x="64" y="49" fill="#172143">M</text>
+      </g>
+    </g>
+  </g>
+  <use href="#arrow" x="700" y="82" fill="#899bdb"/>
+  <text class="type" x="818" y="111">bloo<tspan class="finish" fill="#ffd079">m</tspan></text>
+  <path d="M855 120h24v5h-24z" fill="#ffa86f"/>
+  <!-- The last 8x8 bitmap in hardware/Bloom/Bloom.ino. -->
+  <g transform="translate(913 65) scale(8)">
+    <g class="flower">
+      <path fill="#ff7666" d="M3 0h2v1H3zM1 1h1v1H1zM3 1h2v1H3zM6 1h1v1H6zM0 2h1v1H0zM7 2h1v1H7zM1 3h1v1H1zM3 3h2v1H3zM6 3h1v1H6zM3 4h2v1H3z"/>
+      <path fill="#ffe581" d="M2 2h1v1H2zM5 2h1v1H5z"/>
+      <path fill="#8ee3a9" d="M1 5h2v1H1zM4 5h1v3H4zM6 5h1v1H6zM3 6h3v1H3z"/>
+    </g>
+  </g>
+  <g class="glint" fill="#ffdfa1">
+    <use href="#spark" x="926" y="40"/>
+    <use href="#spark" x="970" y="51"/>
+    <path d="M946 25h5v5h-5zM902 60h5v5h-5z"/>
+  </g>
+</svg>

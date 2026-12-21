@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="202" viewBox="0 0 820 202" role="img" aria-labelledby="title desc">
+  <title id="title">Bloom’s five LED frames</title>
+  <desc id="desc">Waiting, sprouting at the start of a break, then growing at 20, 40 and 60 seconds.</desc>
+  <!-- Each lit square is one set bit in the corresponding Bloom.ino row, MSB first. -->
+  <defs>
+    <pattern id="led" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="11" height="11" rx="2" fill="#273454"/>
+    </pattern>
+    <g id="panel">
+      <rect x="-8" y="-8" width="128" height="128" rx="10" stroke="#425581" stroke-width="2" fill="#09112a"/>
+      <rect width="112" height="112" fill="url(#led)"/>
+    </g>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#0a1737"/><stop offset=".55" stop-color="#182655"/><stop offset="1" stop-color="#34214e"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="202" rx="16" fill="url(#sky)"/>
+  <g fill="#ff8966" font-family="Consolas, 'Liberation Mono', monospace" font-weight="bold" font-size="25" text-anchor="middle">
+    <g transform="translate(34 25)">
+      <use href="#panel"/>
+      <path d="M43 71h11v11h-11zM57 71h11v11h-11zM43 85h11v11h-11zM57 85h11v11h-11z"/>
+      <text x="56" y="154" fill="#ffe6bc">Ready</text>
+    </g>
+    <g transform="translate(194 25)">
+      <use href="#panel"/>
+      <path d="M15 43h11v11h-11zM29 43h11v11h-11zM29 57h11v11h-11zM43 57h11v11h-11zM57 57h11v11h-11zM57 71h11v11h-11zM57 85h11v11h-11z"/>
+      <text x="56" y="154" fill="#ffe6bc">0 s</text>
+    </g>
+    <g transform="translate(354 25)">
+      <use href="#panel"/>
+      <path d="M71 29h11v11h-11zM85 29h11v11h-11zM15 43h11v11h-11zM29 43h11v11h-11zM57 43h11v11h-11zM71 43h11v11h-11zM29 57h11v11h-11zM43 57h11v11h-11zM57 57h11v11h-11zM57 71h11v11h-11zM57 85h11v11h-11z"/>
+      <text x="56" y="154" fill="#ffe6bc">20 s</text>
+    </g>
+    <g transform="translate(514 25)">
+      <use href="#panel"/>
+      <path d="M43 15h11v11h-11zM57 15h11v11h-11zM29 29h11v11h-11zM43 29h11v11h-11zM57 29h11v11h-11zM71 29h11v11h-11zM43 43h11v11h-11zM57 43h11v11h-11zM57 57h11v11h-11zM15 71h11v11h-11zM29 71h11v11h-11zM57 71h11v11h-11zM43 85h11v11h-11zM57 85h11v11h-11zM57 99h11v11h-11z"/>
+      <text x="56" y="154" fill="#ffe6bc">40 s</text>
+    </g>
+    <g transform="translate(674 25)">
+      <use href="#panel"/>
+      <path d="M43 1h11v11h-11zM57 1h11v11h-11zM15 15h11v11h-11zM43 15h11v11h-11zM57 15h11v11h-11zM85 15h11v11h-11zM1 29h11v11h-11zM29 29h11v11h-11zM71 29h11v11h-11zM99 29h11v11h-11zM15 43h11v11h-11zM43 43h11v11h-11zM57 43h11v11h-11zM85 43h11v11h-11zM43 57h11v11h-11zM57 57h11v11h-11zM15 71h11v11h-11zM29 71h11v11h-11zM57 71h11v11h-11zM85 71h11v11h-11zM43 85h11v11h-11zM57 85h11v11h-11zM71 85h11v11h-11zM57 99h11v11h-11z"/>
+      <text x="56" y="154" fill="#ffe6bc">60 s</text>
+    </g>
+  </g>
+</svg>
